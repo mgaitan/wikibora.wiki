@@ -12,8 +12,13 @@ Por ejemplo scrapers, visualizadores, etc.
 - [BORA Entity Extraction](https://github.com/desarrollandoAmericaLatina/ar-boletin-sociedades). Código Ruby, sin mantenimiento
 - [Boletin No oficial](https://github.com/javierfernandes/BoletinNoOficial). Bot de twitter que publica decretos. 
 
-## Software relacionados 
+## Software de inspiración para wikibora
 
-- [LibreBORME](https://github.com/PabloCastellano/libreborme). 
+- https://github.com/datoslibres/boletinoficial Releva designaciones, toma de deuda y otras métricas a partir de parsear el boletin oficial. Se puede navegar desde [acá](https://htmlpreview.github.io/?https://github.com/datoslibres/boletinoficial/blob/master/index.html). El autor publica en [este blog](https://datoabierto.wordpress.com/)
+- [LibreBORME](https://github.com/PabloCastellano/libreborme). [LibreBorme](https://libreborme.net/) es una plataforma para la consulta y el análisis del Boletín Oficial del Registro Mercantil (equivalente a la Segunda Sección del BORA (es decir, cambios en sociedades))
+
+## Linked Data 
+- [Django RFD io](https://github.com/rob-metalinkage/django-rdf-io)
+
 
 
