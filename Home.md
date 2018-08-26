@@ -7,6 +7,7 @@ Por ahora relevamos.
 
 Por ejemplo scrapers, visualizadores, etc. 
 
+- https://github.com/dedio/bora-scraper  Basado en Scrapy, actualizado. 
 - [Scrapper del BORA](https://github.com/angdmz/Boletin-Oficial-Scrapper). Hace requests al endpoint y usa la respuesta json 
 - [bocaba_scraper](https://github.com/dedio/bocaba_scraper): Scraper del boletin Oficial de CABA
 - [BORA Entity Extraction](https://github.com/desarrollandoAmericaLatina/ar-boletin-sociedades). Código Ruby, sin mantenimiento
